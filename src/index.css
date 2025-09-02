@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+a[href*="lovable.dev"] {
+  display: none !important;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 120 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 10% 15%;
+
+    --primary: 120 60% 20%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 120 40% 35%;
+
+    --secondary: 30 25% 85%;
+    --secondary-foreground: 30 15% 25%;
+
+    --muted: 120 20% 95%;
+    --muted-foreground: 120 10% 45%;
+
+    --accent: 90 60% 55%;
+    --accent-foreground: 0 0% 98%;
+
+    --success: 120 70% 40%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 45 90% 60%;
+    --warning-foreground: 45 15% 15%;
+
+    --earth: 30 35% 45%;
+    --earth-foreground: 0 0% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 20% 88%;
+    --input: 120 20% 94%;
+    --ring: 120 60% 20%;
+
+    /* Agricultural gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-earth: linear-gradient(135deg, hsl(var(--earth)), hsl(30 25% 55%));
+    --gradient-nature: linear-gradient(135deg, hsl(var(--success)), hsl(var(--accent)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(120 30% 98%));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(var(--primary) / 0.1);
+    --shadow-glow: 0 0 30px hsl(var(--primary-glow) / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 25% 8%;
+    --foreground: 120 15% 90%;
+
+    --card: 120 25% 10%;
+    --card-foreground: 120 15% 90%;
+
+    --popover: 120 25% 10%;
+    --popover-foreground: 120 15% 90%;
+
+    --primary: 120 50% 70%;
+    --primary-foreground: 120 25% 8%;
+    --primary-glow: 120 60% 50%;
+
+    --secondary: 30 20% 15%;
+    --secondary-foreground: 30 15% 85%;
+
+    --muted: 120 15% 12%;
+    --muted-foreground: 120 10% 60%;
+
+    --accent: 90 50% 65%;
+    --accent-foreground: 120 25% 8%;
+
+    --success: 120 60% 50%;
+    --success-foreground: 120 25% 8%;
+
+    --warning: 45 80% 70%;
+    --warning-foreground: 45 25% 15%;
+
+    --earth: 30 30% 55%;
+    --earth-foreground: 120 25% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 15% 18%;
+    --input: 120 15% 15%;
+    --ring: 120 50% 70%;
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-earth: linear-gradient(135deg, hsl(var(--earth)), hsl(30 25% 45%));
+    --gradient-nature: linear-gradient(135deg, hsl(var(--success)), hsl(var(--accent)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(120 20% 12%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
